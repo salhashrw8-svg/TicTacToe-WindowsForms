@@ -1,0 +1,12 @@
+C:\Users\Probook\source\repos\Draw\bin\Debug\Draw.exe.config
+C:\Users\Probook\source\repos\Draw\bin\Debug\Draw.exe
+C:\Users\Probook\source\repos\Draw\bin\Debug\Draw.pdb
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.csproj.AssemblyReference.cache
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.Form1.resources
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.Properties.Resources.resources
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.csproj.GenerateResource.cache
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.csproj.CoreCompileInputs.cache
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.exe
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.pdb
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.UserControl1.resources
+C:\Users\Probook\source\repos\Draw\obj\Debug\Draw.XO_Game.resources
